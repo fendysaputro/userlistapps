@@ -12,8 +12,13 @@ converterMoshi = "2.9.0"
 retrofit = "2.9.0"
 kotlinxCoroutinesAndroid = "1.7.3"
 lifecycleViewmodelCompose = "2.9.0"
+mockk = "1.13.12"
+coreTesting = "2.2.0"
 
 [libraries]
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesAndroid" }
+androidx-core-testing = { module = "androidx.arch.core:core-testing", version.ref = "coreTesting" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
